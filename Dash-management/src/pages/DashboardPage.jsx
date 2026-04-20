@@ -21,7 +21,7 @@ const DashboardPage = () => {
     <div className="page-wrapper">
       <div style={{ maxWidth: 960, margin: '0 auto', padding: '1.5rem 1.5rem 5rem' }}>
 
-        {/* Breadcrumb */}
+      
         <nav className="breadcrumb">
           <Link to="/">Home</Link>
           <ChevronRight size={13} className="sep" />
@@ -113,7 +113,7 @@ const DashboardPage = () => {
                     </div>
                   )}
 
-                  {/* Action */}
+               
                   <div style={{ marginTop: '1rem', display: 'flex', justifyContent: 'flex-end' }}>
                     <button
                       className="btn btn-ghost"

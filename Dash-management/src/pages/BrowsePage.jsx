@@ -50,7 +50,7 @@ const BrowsePage = () => {
           <span className="current">Browse Crew</span>
         </nav>
 
-        {/* Page Header */}
+       
         <div style={{ marginBottom: '1.5rem' }}>
           <h1 style={{ fontFamily: 'Syne, sans-serif', fontWeight: 800, fontSize: '1.8rem', marginBottom: '0.3rem' }}>Browse Film Professionals</h1>
           <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem' }}>
@@ -59,7 +59,7 @@ const BrowsePage = () => {
           </p>
         </div>
 
-        {/* Search bar */}
+       
         <div style={{ position: 'relative', marginBottom: '1.5rem', display: 'flex', gap: '0.75rem' }}>
           <div style={{ position: 'relative', flex: 1 }}>
             <Search size={16} style={{ position: 'absolute', left: '0.9rem', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-muted)' }} />
@@ -113,7 +113,7 @@ const BrowsePage = () => {
 
               <div className="divider" style={{ margin: 0 }} />
 
-              {/* Rating range */}
+            
               <div className="form-group">
                 <label className="form-label">Rating Range</label>
                 <div style={{ display: 'flex', gap: '0.5rem', alignItems: 'center', marginBottom: '0.5rem' }}>
@@ -140,7 +140,7 @@ const BrowsePage = () => {
 
               <div className="divider" style={{ margin: 0 }} />
 
-              {/* Role */}
+            
               <div className="form-group">
                 <label className="form-label">Role / Profession</label>
                 <select
@@ -155,7 +155,7 @@ const BrowsePage = () => {
 
               <div className="divider" style={{ margin: 0 }} />
 
-              {/* Location */}
+             
               <div className="form-group">
                 <label className="form-label">Location</label>
                 <select
@@ -174,7 +174,7 @@ const BrowsePage = () => {
             </aside>
           )}
 
-          {/* Grid */}
+         
           <div style={{ flex: 1, minWidth: 0 }}>
             {filtered.length === 0 ? (
               <div className="empty-state">

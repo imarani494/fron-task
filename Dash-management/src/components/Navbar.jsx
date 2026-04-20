@@ -6,6 +6,8 @@ const Navbar = () => {
   const navigate = useNavigate();
 
   return (
+    // </div></div>
+
     <nav className="navbar">
       <Link to="/" className="nav-logo">
         CREW<span>•</span>CAST

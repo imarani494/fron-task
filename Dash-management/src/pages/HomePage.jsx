@@ -42,7 +42,7 @@ const HomePage = () => {
         overflow: 'hidden',
         padding: '4rem 2rem 2rem',
       }}>
-        {/* Background decoration */}
+      
         <div style={{
           position: 'absolute', inset: 0, zIndex: 0,
           background: 'radial-gradient(ellipse 80% 60% at 50% -20%, rgba(255,92,53,0.12), transparent)',
@@ -78,7 +78,7 @@ const HomePage = () => {
         </div>
       </section>
 
-      {/* Stats bar */}
+    
       <section style={{ background: 'var(--bg-2)', borderTop: '1px solid var(--border)', borderBottom: '1px solid var(--border)', padding: '2rem' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))', gap: '2rem', textAlign: 'center' }}>
           {stats.map(s => (
@@ -116,7 +116,7 @@ const HomePage = () => {
         </div>
       </section>
 
-      {/* Featured Professionals */}
+    
       <section style={{ padding: '0 2rem 5rem' }}>
         <div style={{ maxWidth: 1100, margin: '0 auto' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '2rem', flexWrap: 'wrap', gap: '1rem' }}>
@@ -179,7 +179,7 @@ const HomePage = () => {
         </div>
       </section>
 
-      {/* CTA Banner */}
+    
       <section style={{ padding: '0 2rem 6rem' }}>
         <div style={{ maxWidth: 1100, margin: '0 auto' }}>
           <div style={{

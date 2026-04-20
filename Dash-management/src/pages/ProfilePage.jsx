@@ -49,10 +49,10 @@ const ProfilePage = () => {
 
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 320px', gap: '2rem', alignItems: 'start' }}>
 
-          {/* Left: Main profile */}
+         
           <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
 
-            {/* Profile header card */}
+            
             <div className="card" style={{ padding: '2rem' }}>
               <div style={{ display: 'flex', gap: '1.5rem', alignItems: 'flex-start', flexWrap: 'wrap' }}>
                 <div className="avatar avatar-lg" style={{ background: avatarColor }}>{avatar}</div>
@@ -110,7 +110,7 @@ const ProfilePage = () => {
               </div>
             </div>
 
-            {/* Portfolio */}
+       
             <div className="card" style={{ padding: '1.75rem' }}>
               <h2 style={{ fontFamily: 'Syne, sans-serif', fontWeight: 700, fontSize: '1.05rem', marginBottom: '1rem' }}>
                 <Award size={16} style={{ display: 'inline', marginRight: '0.5rem', verticalAlign: 'middle' }} />
@@ -126,7 +126,7 @@ const ProfilePage = () => {
               </div>
             </div>
 
-            {/* Languages */}
+           
             <div className="card" style={{ padding: '1.75rem' }}>
               <h2 style={{ fontFamily: 'Syne, sans-serif', fontWeight: 700, fontSize: '1.05rem', marginBottom: '1rem' }}>
                 <Languages size={16} style={{ display: 'inline', marginRight: '0.5rem', verticalAlign: 'middle' }} />
@@ -140,7 +140,7 @@ const ProfilePage = () => {
             </div>
           </div>
 
-          {/* Right: Booking sidebar */}
+         
           <div style={{ position: 'sticky', top: '84px', display: 'flex', flexDirection: 'column', gap: '1rem' }}>
             <div className="card" style={{ padding: '1.5rem' }}>
               <div style={{ textAlign: 'center', marginBottom: '1.25rem' }}>
@@ -180,7 +180,7 @@ const ProfilePage = () => {
               )}
             </div>
 
-            {/* Quick stats */}
+        
             <div className="card" style={{ padding: '1.25rem' }}>
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.75rem', textAlign: 'center' }}>
                 {[

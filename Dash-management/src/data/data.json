@@ -2,7 +2,7 @@
   "professionals": [
     {
       "id": 1,
-      "name": "Arjun Sharma",
+      "name": "imrankhan",
       "role": "Director",
       "location": "Mumbai, MH",
       "rating": 4.9,
@@ -14,7 +14,11 @@
       "experience": "12 years",
       "bio": "Award-winning director with over a decade of experience in Bollywood productions. Specializes in drama and action genres.",
       "skills": ["Feature Films", "Short Films", "Commercials", "Music Videos"],
-      "portfolio": ["Zindagi Na Milegi Dobara (AD)", "Dil Dhadakne Do (AD)", "Gully Boy (Co-Dir)"],
+      "portfolio": [
+        "Zindagi Na Milegi Dobara (AD)",
+        "Dil Dhadakne Do (AD)",
+        "Gully Boy (Co-Dir)"
+      ],
       "availability": "Available",
       "languages": ["Hindi", "English", "Marathi"]
     },
@@ -31,8 +35,17 @@
       "verified": true,
       "experience": "7 years",
       "bio": "Experienced AD with strong organizational skills and a passion for storytelling. Has worked on major OTT productions.",
-      "skills": ["Production Planning", "Scheduling", "Casting", "Script Breakdown"],
-      "portfolio": ["Sacred Games (AD)", "Delhi Crime (AD)", "Mirzapur S2 (AD)"],
+      "skills": [
+        "Production Planning",
+        "Scheduling",
+        "Casting",
+        "Script Breakdown"
+      ],
+      "portfolio": [
+        "Sacred Games (AD)",
+        "Delhi Crime (AD)",
+        "Mirzapur S2 (AD)"
+      ],
       "availability": "Available",
       "languages": ["Hindi", "English", "Malayalam"]
     },
@@ -49,14 +62,23 @@
       "verified": true,
       "experience": "10 years",
       "bio": "Visually driven DOP with expertise in natural lighting and handheld cinematography. Known for cinematic storytelling.",
-      "skills": ["Lighting", "Camera Operation", "Color Grading", "Drone Footage"],
-      "portfolio": ["Raat Akeli Hai (DOP)", "Lust Stories (Cam)", "Tribhanga (DOP)"],
+      "skills": [
+        "Lighting",
+        "Camera Operation",
+        "Color Grading",
+        "Drone Footage"
+      ],
+      "portfolio": [
+        "Raat Akeli Hai (DOP)",
+        "Lust Stories (Cam)",
+        "Tribhanga (DOP)"
+      ],
       "availability": "Busy",
       "languages": ["Hindi", "English", "Gujarati"]
     },
     {
       "id": 4,
-      "name": "Sneha Kapoor",
+      "name": "Sneha Raj",
       "role": "Production Designer",
       "location": "Chennai, TN",
       "rating": 4.6,
@@ -67,14 +89,19 @@
       "verified": true,
       "experience": "8 years",
       "bio": "Creative production designer with an eye for period aesthetics and contemporary minimalism. Works across film and advertising.",
-      "skills": ["Set Design", "Art Direction", "Prop Styling", "Location Scouting"],
+      "skills": [
+        "Set Design",
+        "Art Direction",
+        "Prop Styling",
+        "Location Scouting"
+      ],
       "portfolio": ["Tumhari Sulu (Set)", "Andhadhun (Art)", "Dhamaka (PD)"],
       "availability": "Available",
       "languages": ["Tamil", "Hindi", "English"]
     },
     {
       "id": 5,
-      "name": "Vikram Joshi",
+      "name": "Ravi Kumar",
       "role": "Sound Designer",
       "location": "Hyderabad, TS",
       "rating": 4.5,
@@ -86,7 +113,11 @@
       "experience": "6 years",
       "bio": "Sound designer with a background in music production. Specializes in immersive audio for OTT platforms.",
       "skills": ["Sound Mixing", "Foley", "ADR", "Dolby Atmos"],
-      "portfolio": ["Scam 1992 (Sound)", "Panchayat (Mix)", "Kota Factory (Sound)"],
+      "portfolio": [
+        "Scam 1992 (Sound)",
+        "Panchayat (Mix)",
+        "Kota Factory (Sound)"
+      ],
       "availability": "Available",
       "languages": ["Telugu", "Hindi", "English"]
     },
@@ -103,8 +134,17 @@
       "verified": true,
       "experience": "9 years",
       "bio": "Fashion-trained costume designer blending traditional and contemporary aesthetics for screen. Expert in period dramas.",
-      "skills": ["Costume Sourcing", "Period Styling", "Character Dressing", "Wardrobe Management"],
-      "portfolio": ["Kahaani 2 (Costume)", "Binodini (Lead)", "Amazon Obhijaan (Wardrobe)"],
+      "skills": [
+        "Costume Sourcing",
+        "Period Styling",
+        "Character Dressing",
+        "Wardrobe Management"
+      ],
+      "portfolio": [
+        "Kahaani 2 (Costume)",
+        "Binodini (Lead)",
+        "Amazon Obhijaan (Wardrobe)"
+      ],
       "availability": "Available",
       "languages": ["Bengali", "Hindi", "English"]
     },
@@ -121,8 +161,17 @@
       "verified": true,
       "experience": "8 years",
       "bio": "Film editor with sharp narrative instincts. Known for pacing and rhythm in high-octane action films.",
-      "skills": ["Premiere Pro", "DaVinci Resolve", "Sound Sync", "VFX Supervision"],
-      "portfolio": ["War (Edit Assist)", "Sooryavanshi (Asst)", "Uri (Asst Edit)"],
+      "skills": [
+        "Premiere Pro",
+        "DaVinci Resolve",
+        "Sound Sync",
+        "VFX Supervision"
+      ],
+      "portfolio": [
+        "War (Edit Assist)",
+        "Sooryavanshi (Asst)",
+        "Uri (Asst Edit)"
+      ],
       "availability": "Busy",
       "languages": ["Hindi", "English"]
     },
@@ -140,7 +189,11 @@
       "experience": "11 years",
       "bio": "Celebrity makeup artist specializing in HD makeup, SFX, and prosthetics. Works across film, web, and fashion.",
       "skills": ["HD Makeup", "SFX", "Prosthetics", "Bridal & Editorial"],
-      "portfolio": ["K.G.F Chapter 2 (Makeup)", "Master (SFX)", "777 Charlie (MUA)"],
+      "portfolio": [
+        "K.G.F Chapter 2 (Makeup)",
+        "Master (SFX)",
+        "777 Charlie (MUA)"
+      ],
       "availability": "Available",
       "languages": ["Kannada", "Tamil", "English", "Hindi"]
     },
@@ -158,7 +211,11 @@
       "experience": "5 years",
       "bio": "Emerging director with a background in documentary filmmaking. Passionate about socially relevant narratives.",
       "skills": ["Documentary", "Short Films", "Brand Films", "Web Series"],
-      "portfolio": ["Short Doc Series (Dir)", "Brand Films for Tata", "Regional OTT Series"],
+      "portfolio": [
+        "Short Doc Series (Dir)",
+        "Brand Films for Tata",
+        "Regional OTT Series"
+      ],
       "availability": "Available",
       "languages": ["Hindi", "Rajasthani", "English"]
     },
@@ -175,14 +232,23 @@
       "verified": true,
       "experience": "7 years",
       "bio": "Casting director with an extensive network of talent across India. Known for discovering fresh faces.",
-      "skills": ["Talent Scouting", "Audition Management", "Script Analysis", "Contract Negotiation"],
-      "portfolio": ["Casting for Zee5 Originals", "Amazon Prime Projects", "Major Hindi Films"],
+      "skills": [
+        "Talent Scouting",
+        "Audition Management",
+        "Script Analysis",
+        "Contract Negotiation"
+      ],
+      "portfolio": [
+        "Casting for Zee5 Originals",
+        "Amazon Prime Projects",
+        "Major Hindi Films"
+      ],
       "availability": "Available",
       "languages": ["Urdu", "Hindi", "English"]
     },
     {
       "id": 11,
-      "name": "Deepak Verma",
+      "name": "Tamana Ansari",
       "role": "Assistant Director",
       "location": "Lucknow, UP",
       "rating": 4.4,
@@ -193,8 +259,17 @@
       "verified": true,
       "experience": "4 years",
       "bio": "Dedicated AD with solid on-set experience. Works efficiently in fast-paced production environments.",
-      "skills": ["Floor Management", "Daily Call Sheets", "Continuity", "Script Supervision"],
-      "portfolio": ["UP-based Regional Films", "TV Serials (Star Plus)", "Ad Films"],
+      "skills": [
+        "Floor Management",
+        "Daily Call Sheets",
+        "Continuity",
+        "Script Supervision"
+      ],
+      "portfolio": [
+        "UP-based Regional Films",
+        "TV Serials (Star Plus)",
+        "Ad Films"
+      ],
       "availability": "Available",
       "languages": ["Hindi", "English"]
     },
@@ -211,12 +286,41 @@
       "verified": true,
       "experience": "7 years",
       "bio": "South Indian DOP with expertise in Telugu and Tamil cinema. Known for rich color palettes and wide-angle storytelling.",
-      "skills": ["ARRI Alexa", "Sony Venice", "Anamorphic Lenses", "Underwater Shooting"],
-      "portfolio": ["Pushpa (2nd Unit)", "RRR (Assist)", "Sarkaru Vaari Paata (Unit)"],
+      "skills": [
+        "ARRI Alexa",
+        "Sony Venice",
+        "Anamorphic Lenses",
+        "Underwater Shooting"
+      ],
+      "portfolio": [
+        "Pushpa (2nd Unit)",
+        "RRR (Assist)",
+        "Sarkaru Vaari Paata (Unit)"
+      ],
       "availability": "Busy",
       "languages": ["Telugu", "Tamil", "Hindi", "English"]
     }
   ],
-  "roles": ["Director", "Assistant Director", "Cinematographer", "Production Designer", "Sound Designer", "Costume Designer", "Editor", "Makeup Artist", "Casting Director"],
-  "locations": ["Mumbai, MH", "Delhi, DL", "Pune, MH", "Chennai, TN", "Hyderabad, TS", "Kolkata, WB", "Bangalore, KA", "Jaipur, RJ", "Lucknow, UP"]
+  "roles": [
+    "Director",
+    "Assistant Director",
+    "Cinematographer",
+    "Production Designer",
+    "Sound Designer",
+    "Costume Designer",
+    "Editor",
+    "Makeup Artist",
+    "Casting Director"
+  ],
+  "locations": [
+    "Mumbai, MH",
+    "Delhi, DL",
+    "Pune, MH",
+    "Chennai, TN",
+    "Hyderabad, TS",
+    "Kolkata, WB",
+    "Bangalore, KA",
+    "Jaipur, RJ",
+    "Lucknow, UP"
+  ]
 }
